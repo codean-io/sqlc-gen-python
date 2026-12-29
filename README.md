@@ -1,4 +1,8 @@
 # README
+
+> [!IMPORTANT]
+> This plugin is deprecated in favor of a much improved Rust based one at https://github.com/kevinvalk/sqlc-gen-python
+
 ## Usage
 
 ```yaml
